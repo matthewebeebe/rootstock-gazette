@@ -1,0 +1,76 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Behind The Scenes: Rootstock Weekly Ops – Rootstock Gazette</title><meta name="description" content="Texts, Quick Calls, and Visits—look behind the scenes at Rootstock."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Baskervville:ital,wght@0,400;0,700;1,400&family=Jost:wght@400;500&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet"><style>
+:root{color-scheme:light;--bg:#f4f2f2;--ink:#7c2e4a;--deep:#5e1f37;--muted:#8f6070;--line:#e6d9cf;--orange:#e87431;--card:#fff}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Baskervville,Georgia,serif;overflow-x:clip}
+a{color:var(--ink)}
+img{max-width:100%;height:auto}
+.wrap{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+header.top{background:var(--bg);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px;max-width:1240px;margin:auto}
+header.top img{width:150px;display:block}
+nav{display:flex;gap:22px;flex-wrap:wrap;font:500 15px Jost,system-ui,sans-serif}
+nav a{text-decoration:none}nav a:hover{color:var(--orange)}
+.paper{display:block;width:100%;height:auto}
+.crumb{font:14px Jost,system-ui,sans-serif;color:var(--muted);display:block;max-width:calc(680px + 2*max(5vw,16px));margin:0 auto;padding-bottom:12px}
+.crumb a{color:var(--orange);text-decoration:none}.crumb a:hover{text-decoration:underline}
+.mini{display:block;max-width:calc(680px + 2*max(5vw,16px));margin:auto;padding-block:18px 22px}
+.mini img{display:block;width:100%}
+.mast{max-width:1240px;margin:auto;padding-block:28px 8px;text-align:center}
+.mast img{width:min(100%,980px);display:block;margin:auto}
+.mast h1{position:absolute;left:-9999px}
+.tag{font-size:clamp(19px,2.4vw,24px);font-weight:700;line-height:1.3;max-width:760px;margin:18px auto 6px}
+.credit{background:#1d1d1f;color:#e9e9ec;font:400 14px/1.4 'IBM Plex Sans',system-ui,sans-serif;padding:calc(10px + env(safe-area-inset-top,0px)) max(5vw,16px,env(safe-area-inset-right,0px)) 10px max(5vw,16px,env(safe-area-inset-left,0px))}
+.credit div{max-width:1240px;margin:auto;display:flex;justify-content:space-between;gap:6px 20px;flex-wrap:wrap}
+.credit b{font-weight:600;color:#fff}.credit a{color:#fff;text-decoration:underline;text-underline-offset:3px}.credit a:hover{color:#ffd9c2}
+.grid{max-width:1240px;margin:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:28px;padding-block:32px 64px}
+.card{text-decoration:none;display:flex;flex-direction:column;gap:10px}
+.card .ph{aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:var(--line)}
+.card .ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+.card:hover .ph img{transform:scale(1.03)}
+.card time,.meta{font:400 14px Jost,system-ui,sans-serif;color:var(--muted)}
+.card h2{font-size:22px;line-height:1.2;margin:0}
+.card p{font-size:15px;line-height:1.5;margin:0;color:var(--deep)}
+.hero{max-width:1240px;margin:auto;aspect-ratio:16/7;overflow:hidden}
+.hero img{width:100%;height:100%;object-fit:cover;display:block}
+article{max-width:calc(680px + 2*max(5vw,16px));margin:auto;padding-block:36px 24px}
+article h1{font-size:clamp(32px,5vw,46px);line-height:1.08;margin:0 0 14px}
+.meta{margin-bottom:28px;display:flex;gap:6px 14px;flex-wrap:wrap}
+.meta b{font-weight:500;color:var(--ink)}
+.body h2{font-size:24px;line-height:1.25;margin:2em 0 .5em}
+.body h3{font-size:20px;line-height:1.3;margin:1.6em 0 .4em}
+.body p,.body li{color:var(--deep)}
+.body img{display:block;margin:1.4em auto;border-radius:8px}
+.body figure{margin:1.6em 0}
+.body blockquote{border-left:3px solid var(--orange);margin:1.5em 0;padding:.2em 0 .2em 1.2em;font-style:italic}
+.body table{border-collapse:collapse;width:100%;font-size:15px}.tw{overflow-x:auto}
+.body td,.body th{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left}
+.body .chart img.dw-still{border-radius:0;margin:0}.chart p.dw-link{background:none;border:0;padding:6px 0 0;font-size:14px}
+.chart p{font:15px Jost,system-ui,sans-serif;background:#fff;border:1px solid var(--line);border-radius:8px;padding:14px 16px}
+.orig{max-width:calc(680px + 2*max(5vw,16px));margin:12px auto 0;padding-block:20px;border-top:1px solid var(--line);font-size:15px;color:var(--muted)}
+.pn{max-width:calc(680px + 2*max(5vw,16px));margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:16px;padding-block:20px 56px;font:15px Jost,system-ui,sans-serif}
+.pn a{text-decoration:none;display:block}.pn a span{display:block;font:700 18px/1.25 Baskervville,Georgia,serif;margin-top:4px}
+.pn .n{text-align:right}
+footer{border-top:1px solid var(--line);font:14px Jost,system-ui,sans-serif;color:var(--muted)}
+footer .wrap{max-width:1240px;margin:auto;padding-block:24px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(prefers-reduced-motion:reduce){.card .ph img{transition:none}}
+@media(max-width:600px){nav{gap:14px;font-size:14px}header.top img{width:120px}.pn{grid-template-columns:1fr}.pn .n{text-align:left}}
+</style></head><body><aside class="credit" aria-label="About this archive"><div><span>Written and designed by <b>Matthew Beebe</b> for Rootstock.</span><a href="https://bepragmattic.com">See more of my work</a></div></aside><img class="paper" src="../img/paper.png" alt=""><a class="mini wrap" href="../index.html" aria-label="Rootstock Gazette, all articles"><img src="../img/masthead.png" alt="Rootstock Gazette"></a><nav class="crumb wrap" aria-label="Breadcrumb"><a href="../index.html">Rootstock Gazette</a> <span aria-hidden="true">›</span> <span>Behind The Scenes: Rootstock Weekly Ops</span></nav><div class="hero"><img src="../img/behind-the-scenes-rootstock-weekly-ops/rootstock_van_illustration_329928ff-2436-47e0-b21b-7ab3cc8b8a8c.png" alt=""></div><main><article class="wrap"><h1>Behind The Scenes: Rootstock Weekly Ops</h1><div class="meta"><span>By <b>Matthew Beebe</b></span><time>July 24, 2025</time><span>1 min read</span></div><div class="body"><h2 data-pm-slice="1 1 []"><strong><em>Grower Communications: Texts, Quick Calls, and Visits</em></strong></h2>
+<p><a href="https://rootstock.earth/">Rootstock</a> communicates with our growers weekly—over text and quick phone calls, because farmers are always in motion. We reach out, and they reply when they find a moment. That’s how we know what’s ripening, in short supply, and what’s headed our way. We also make visits to try samples!</p>
+<h2><strong><em>Monday, After Midnight</em></strong></h2>
+<p>Monday afternoon we send the order reminder, which triggers a flurry of orders. Midnight is the cutoff—but if you order before we wake up Tuesday, you’re good.</p>
+<p>On Tuesday mornings, we wake up excited to see what sold and how much demand we generated for the farms.</p>
+<p>From there, we get to work wrangling spreadsheets to generate three things: purchase orders for farmers, pack lists for pickups and deliveries, and delivery routes.</p>
+<p>We round up farm orders to the nearest full case to make things easier for the farmers, and then we text the numbers their way and wait for confirmation.</p>
+<h2><strong><em>Occasional Hiccups</em></strong></h2>
+<p>Cooler weather has slowed some crops this summer, and on Wednesday, Julia got a call from Jason at Birdsong Orchards:</p>
+<p><em>          “They’re just not quite ready yet.”</em></p>
+<p>If you ordered Shiro plums and got a refund, that’s why. We appreciate Jason’s transparency—we’re committed to offering only the most flavorful, high-quality fruit. Pray for warm sun!</p>
+<p><img alt="" loading="lazy" src="../img/behind-the-scenes-rootstock-weekly-ops/rootstock_van_illustration.png"/></p>
+<h2 data-pm-slice="1 1 []"><strong><em>Thursday: The Big Day for Pickups</em></strong></h2>
+<p>We start the farm pick-up run bright and early. By 2 PM, the van returns. Meanwhile, we have prepped the packing station.</p>
+<p>We pack community pickups first, then home deliveries, which go into cold storage overnight. And of course, we tuck a Gazette into every bag.</p>
+<h2><strong><em>Friday Morning: Deliveries in Our Service Area</em></strong></h2>
+<p>We sort the bags by route and start the delivery runs early. By 9 AM, another week is in the books.</p>
+<h2><strong><em>Looking Ahead</em></strong></h2>
+<p>Rootstock is a lot of work—and a lot of joy. As fall approaches, we’re finding ways to simplify, automate, and grow—so we can reach more conscious eaters who care about flavor, health, fairness, and where their food comes from.</p></div></article><p class="orig wrap">Originally published in the Rootstock Gazette on July 24, 2025.</p><nav class="pn wrap" aria-label="More articles"><a href="strawberry-breeding-is-no-easy-business.html">← Older<span>Strawberry Breeding is no Easy Business</span></a><a class="n" href="live-earth-farm-food-community-and-connection.html">Newer →<span>Live Earth Farm: Food, Community and Connection</span></a></nav></main><footer><div class="wrap"><span>The Rootstock Gazette, 2025–2026. Articles written by Matthew Beebe.</span><a href="../index.html">All Gazette articles</a><a href="https://bepragmattic.com">More work by Matthew Beebe</a></div></footer></body></html>
